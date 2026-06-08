@@ -169,6 +169,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let pinned = false;
     let hideTimer = null;
     let currentSrc = '';
+    let loadToken = 0;
     let activeDemos = [];
     let activeTab = 0;
     let userPositioned = false;
@@ -271,6 +272,25 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     };
 
+    const playCurrentVideo = () => {
+      if (!currentSrc || demoPlayer.classList.contains('has-error')) return;
+
+      demoPlayerVideo.preload = 'auto';
+
+      const attemptPlay = () => {
+        demoPlayerVideo.play().catch(() => {
+          showVideoError('Video could not play. Try again or check your connection.');
+        });
+      };
+
+      if (demoPlayerVideo.readyState >= 2) {
+        attemptPlay();
+      } else {
+        demoPlayerVideo.addEventListener('canplay', attemptPlay, { once: true });
+        demoPlayerVideo.load();
+      }
+    };
+
     const loadVideo = (src, force = false) => {
       if (!src) {
         showVideoError('No demo video added yet.');
@@ -281,9 +301,15 @@ document.addEventListener('DOMContentLoaded', () => {
       resetPlayback();
       clearVideoError();
       currentSrc = src;
+      const token = ++loadToken;
       applyPoster(activeDemos[activeTab]?.poster || '');
+      demoPlayerVideo.preload = 'none';
       demoPlayerVideo.src = src;
       demoPlayerVideo.load();
+
+      demoPlayerVideo.addEventListener('loadedmetadata', () => {
+        if (token === loadToken) clearVideoError();
+      }, { once: true });
     };
 
     const positionNearButton = (rect) => {
@@ -371,15 +397,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     demoPlayerPlay.addEventListener('click', () => {
-      if (demoPlayer.classList.contains('has-error')) return;
-      demoPlayerVideo.play().catch(() => {
-        showVideoError('Video could not play. Convert to MP4 (H.264).');
-      });
+      playCurrentVideo();
     });
 
     demoPlayerVideo.addEventListener('loadeddata', clearVideoError);
 
     demoPlayerVideo.addEventListener('error', () => {
+      if (!currentSrc) return;
+
+      const err = demoPlayerVideo.error;
+      // Ignore aborted loads (hover/tab switch/close)
+      if (err && err.code === MediaError.MEDIA_ERR_ABORTED) return;
+
       const ext = currentSrc.split('.').pop()?.toLowerCase();
       if (ext === 'mkv' || ext === 'avi' || ext === 'mov') {
         showVideoError(`${ext.toUpperCase()} format is not supported. Save as MP4 (H.264).`);
@@ -403,7 +432,7 @@ document.addEventListener('DOMContentLoaded', () => {
     demoPlayerVideo.addEventListener('click', () => {
       if (demoPlayer.classList.contains('has-error')) return;
       if (demoPlayerVideo.paused) {
-        demoPlayerVideo.play().catch(() => {});
+        playCurrentVideo();
       } else {
         demoPlayerVideo.pause();
       }
@@ -423,10 +452,11 @@ document.addEventListener('DOMContentLoaded', () => {
       demoPlayer.style.height = '';
       demoPlayer.style.left = '';
       demoPlayer.style.top = '';
+      loadToken++;
+      currentSrc = '';
       demoPlayerVideo.removeAttribute('src');
       demoPlayerVideo.removeAttribute('poster');
-      demoPlayerVideo.load();
-      currentSrc = '';
+      demoPlayerVideo.preload = 'none';
       clearVideoError();
       applyPoster('');
       delete demoPlayer.dataset.theme;
