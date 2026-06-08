@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trina Marbella — QA Engineer & Software Developer</title>
+  <meta name="description" content="Trina Marbella — QA and SQA specialist who builds and rigorously tests web and mobile software. Based in Las Piñas, Metro Manila." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <img src="assets/images/trina-avatar.png" alt="" class="logo-icon" width="34" height="34" />
+        <span class="logo-text">TRINA MARBELLA</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#expertise" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#techstack" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <div class="hero-label" data-anim="hero">
+          <span class="label-bar"></span>
+          <span>QA ENGINEER · SQA · SOFTWARE DEVELOPER</span>
+        </div>
+        <h1 class="hero-heading" data-anim="hero">
+          Catching issues<br />before they ship —<br />
+          <span class="text-italic text-crimson">quality first</span>
+        </h1>
+        <p class="hero-sub" data-anim="hero">
+          I specialize in software quality assurance and development — writing test cases,
+          running functional and regression tests, validating APIs and databases, and
+          building reliable web and mobile applications that are ready for production.
+        </p>
+        <div class="hero-buttons" data-anim="hero">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="assets/cv/Marbella_CV.pdf" class="btn btn-ghost has-tooltip" id="downloadCV" download="Marbella_CV.pdf" data-tooltip="Download CV">Download CV</a>
+        </div>
+      </div>
+      <div class="hero-right" data-anim="hero">
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">5<sup>+</sup></span>
+            <span class="stat-label">TEST TYPES</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3<sup>+</sup></span>
+            <span class="stat-label">PROJECTS TESTED</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue">
+      <span>SCROLL TO DISCOVER</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section section--light" id="about">
+    <div class="container">
+      <div class="section-tag" data-anim="up">
+        <span class="tag-bar"></span> ABOUT ME
+      </div>
+      <div class="about-grid">
+        <div class="about-photo" data-anim="up">
+          <div class="photo-frame">
+            <img src="assets/images/trina-profile-nobg.png" alt="Trina Marbella" class="about-photo-img" width="280" height="280" />
+          </div>
+          <div class="photo-accent"></div>
+        </div>
+        <div class="about-text" data-anim="up">
+          <h2 class="heading-lg">
+            Testing with <span class="text-italic text-crimson">rigor,</span><br />
+            building with <span class="text-italic text-golden">confidence.</span>
+          </h2>
+          <p>
+            I'm Trina — a QA engineer and software developer who believes nothing should
+            reach users until it's been properly tested. From manual and regression testing
+            to API validation and database checks, I make sure every feature works as
+            expected before release.
+          </p>
+          <p>
+            At RVN Technology Solutions, I tested SchedLink, nuConneX, and CRM workflows
+            while also contributing to development. On projects like MedRead and foodiebayan,
+            I combine hands-on coding with thorough SQA — because quality isn't a final
+            step, it's part of the process.
+          </p>
+          <blockquote>
+            <span class="quote-mark">"</span>
+            Test it until it's right. Then ship it with confidence.
+          </blockquote>
+          <div class="about-stats">
+            <div class="mini-stat"><strong>SQA</strong><span>Quality Assurance</span></div>
+            <div class="mini-stat"><strong>5+</strong><span>Testing Methods</span></div>
+            <div class="mini-stat"><strong>Dev + QA</strong><span>Dual Focus</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section class="section section--dark" id="experience">
+    <div class="container">
+      <div class="section-tag" data-anim="up">
+        <span class="tag-bar"></span> EXPERIENCE
+      </div>
+      <h2 class="heading-lg" data-anim="up">
+        Work <span class="text-italic text-crimson">Experience</span>
+      </h2>
+      <div class="exp-card" data-anim="up">
+        <div class="exp-header">
+          <div>
+            <h3>Software Developer Intern / QA Tester</h3>
+            <p class="exp-company">RVN Technology Solutions Inc.</p>
+          </div>
+          <div class="exp-meta">
+            <span>Feb 2026 – May 2026</span>
+            <span>Las Piñas, Metro Manila</span>
+          </div>
+        </div>
+        <ul class="feature-list">
+          <li>Developed and maintained SchedLink, an internal scheduling platform for technician booking, task assignment, and client management</li>
+          <li>Implemented and validated REST API and webhook integrations for PMS, email, and SMS services</li>
+          <li>Executed functional, regression, API, and database validation testing to ensure software quality</li>
+          <li>Tested nuConneX WebPhone and CRM platform — communication features, workflows, and data accuracy</li>
+          <li>Created test cases, technical documentation, feature specifications, and QA reports</li>
+        </ul>
+      </div>
+      <div class="edu-grid" data-anim="up">
+        <div class="edu-card">
+          <span class="edu-date">Sep 2022 – Present</span>
+          <h4>Bachelor of Science in Computer Science</h4>
+          <p>STI College Las Piñas · Las Piñas, PH</p>
+        </div>
+        <div class="edu-card">
+          <span class="edu-date">Aug 2020 – Aug 2022</span>
+          <h4>Accounting Business Management (ABM)</h4>
+          <p>Don Carlo Cavina School · Las Piñas, PH</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERTISE ===================== -->
+  <section class="section section--dark" id="expertise">
+    <div class="container">
+      <div class="section-tag" data-anim="up">
+        <span class="tag-bar"></span> WHAT I DO
+      </div>
+      <h2 class="heading-lg text-center" data-anim="up">
+        My <span class="text-italic text-crimson">Expertise</span>
+      </h2>
+      <p class="section-sub text-center" data-anim="up">
+        Software quality assurance at the core — backed by development, API validation, and design skills.
+      </p>
+      <div class="services-grid" data-anim="up">
+        <div class="service-card">
+          <span class="service-num">01</span>
+          <h3>QA &amp; SQA Testing</h3>
+          <p>Manual, functional, regression, and UAT testing — test case creation, defect tracking, and pre-release validation.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">02</span>
+          <h3>Software Development</h3>
+          <p>Web and mobile applications using Java, C#, JavaScript, HTML, CSS, and Android Studio.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">03</span>
+          <h3>API &amp; Database Testing</h3>
+          <p>REST API testing, webhook validation, and database verification using Postman and MySQL.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">04</span>
+          <h3>Documentation &amp; QA Reports</h3>
+          <p>Test cases, technical documentation, feature specs, and QA reports for every release cycle.</p>
+        </div>
+        <div class="service-card service-card--wide">
+          <span class="service-num">05</span>
+          <h3>Mobile &amp; Web Development</h3>
+          <p>Full-stack apps built with React, Laravel, PHP, and mobile-first responsive design.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">06</span>
+          <h3>UI Design</h3>
+          <p>Pixel-perfect interfaces with modern aesthetics, clean typography, and thoughtful color systems.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">07</span>
+          <h3>UI/UX Prototyping</h3>
+          <p>Clean, accessible interfaces designed with Figma, wireframes, and Android XML layouts.</p>
+        </div>
+        <div class="service-card service-card--wide">
+          <span class="service-num">08</span>
+          <h3>AI Integration</h3>
+          <p>Machine learning integration for real-world applications — from prescription scanning to smart automation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESULTS ===================== -->
+  <section class="section section--light results-section">
+    <div class="container">
+      <div class="results-grid" data-anim="up">
+        <div class="result-item">
+          <span class="result-number">5+</span>
+          <span class="result-text">SQA &amp; Testing<br />Methods</span>
+        </div>
+        <div class="result-item">
+          <span class="result-number">3+</span>
+          <span class="result-text">Projects<br />Tested &amp; Built</span>
+        </div>
+        <div class="result-item">
+          <span class="result-number">1</span>
+          <span class="result-text">QA/Dev<br />Internship</span>
+        </div>
+        <div class="result-item">
+          <span class="result-number">4</span>
+          <span class="result-text">Programming<br />Languages</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section section--dark" id="projects">
+    <div class="container">
+      <div class="section-tag" data-anim="up">
+        <span class="tag-bar"></span> PORTFOLIO
+      </div>
+      <h2 class="heading-lg" data-anim="up">
+        Featured <span class="text-italic text-crimson">Projects</span>
+      </h2>
+
+      <!-- SchedLink -->
+      <div class="project-showcase" data-anim="up" data-demo="assets/videos/schedlink-demo.mp4,assets/videos/schedlink-demo1.mp4" data-demo-labels="Staff Dashboard,Admin Dashboard" data-demo-theme="schedlink">
+        <div class="project-visual">
+          <div class="device-duo">
+            <div class="device-phone small">
+              <div class="phone-screen">
+                <div class="app-bar"><span>9:41</span><div class="signal-bars"><i></i><i></i><i></i></div></div>
+                <div class="app-title sm">Schedule</div>
+                <div class="mini-cal">
+                  <div class="cal-days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span></div>
+                  <div class="cal-nums"><span>12</span><span>13</span><span class="today">14</span><span>15</span><span>16</span></div>
+                </div>
+                <div class="sched-items">
+                  <div class="si blue"></div>
+                  <div class="si purple"></div>
+                  <div class="si green"></div>
+                </div>
+              </div>
+            </div>
+            <div class="device-browser small-browser">
+              <div class="browser-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              </div>
+              <div class="browser-body">
+                <div class="mock-sidebar">
+                  <div class="sb-item active"></div><div class="sb-item"></div><div class="sb-item"></div>
+                </div>
+                <div class="mock-content">
+                  <div class="mc-bar"></div>
+                  <div class="chart-bars">
+                    <div class="cb" style="height:40%"></div>
+                    <div class="cb" style="height:70%"></div>
+                    <div class="cb" style="height:55%"></div>
+                    <div class="cb" style="height:85%"></div>
+                    <div class="cb" style="height:60%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-label">Featured — Internship Project</span>
+          <h3>SchedLink</h3>
+          <p class="project-subtitle">Scheduling &amp; Management Platform</p>
+          <p>
+            Developed and maintained at RVN Technology Solutions during my internship.
+            SchedLink streamlines technician booking, task assignment, and client management
+            with REST API and webhook integrations for PMS, email, and SMS notifications.
+          </p>
+          <ul class="feature-list">
+            <li>Technician Booking &amp; Task Assignment</li>
+            <li>REST API &amp; Webhook Integrations</li>
+            <li>QA Testing &amp; Database Validation</li>
+            <li>Real-Time Notifications &amp; Workflows</li>
+          </ul>
+          <div class="project-tags">
+            <span>REST API</span><span>MySQL</span><span>Postman</span><span>QA Testing</span>
+          </div>
+          <div class="project-btns">
+            <a href="https://github.com/Trina-IU" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <button type="button" class="btn btn-ghost btn-sm btn-live-demo">Live Demo</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- MedRead -->
+      <div class="project-showcase reverse" data-anim="up" data-demo="" data-demo-labels="">
+        <div class="project-visual">
+          <div class="device-phone">
+            <div class="phone-screen">
+              <div class="app-bar">
+                <span>9:41</span>
+                <div class="signal-bars"><i></i><i></i><i></i></div>
+              </div>
+              <div class="app-title">MedRead</div>
+              <div class="scan-area">
+                <div class="scan-corners">
+                  <span class="c tl"></span><span class="c tr"></span>
+                  <span class="c bl"></span><span class="c br"></span>
+                </div>
+                <div class="scan-beam"></div>
+                <small>Scan Prescription</small>
+              </div>
+              <div class="app-result">
+                <span class="pill">✓ Analyzed</span>
+                <div class="line"></div>
+                <div class="line short"></div>
+              </div>
+            </div>
+          </div>
+          <div class="badge-float">AI Powered</div>
+        </div>
+        <div class="project-info">
+          <span class="project-label">Academic Project · Jan 2025 – Oct 2025</span>
+          <h3>MedRead</h3>
+          <p class="project-subtitle">AI-Powered Prescription Reader</p>
+          <p>
+            Collaborated with a team to develop an AI-powered prescription reader mobile
+            application using Java and Android Studio. Designed a clean UI with Android XML
+            to enhance usability and accessibility, and participated in testing and debugging
+            to ensure functionality and performance.
+          </p>
+          <ul class="feature-list">
+            <li>Java &amp; Android Studio Development</li>
+            <li>Android XML UI Design</li>
+            <li>AI Prescription Reading</li>
+            <li>Testing &amp; Debugging</li>
+          </ul>
+          <div class="project-tags">
+            <span>Java</span><span>Android Studio</span><span>XML</span><span>Mobile</span>
+          </div>
+          <div class="project-btns">
+            <a href="https://github.com/Trina-IU/Medread-login-register" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- foodiebayan -->
+      <div class="project-showcase" data-anim="up" data-demo="assets/videos/foodiebayan-demo.mp4,assets/videos/foodiebayan-demo1.mp4" data-demo-labels="Customer App,Database and Figma" data-demo-posters="assets/images/foodiebayan-poster.png,assets/images/foodiebayan-poster.png" data-demo-theme="foodiebayan">
+        <div class="project-visual">
+          <div class="device-browser">
+            <div class="browser-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="browser-body">
+              <div class="mock-sidebar">
+                <div class="sb-item active"></div>
+                <div class="sb-item"></div>
+                <div class="sb-item"></div>
+                <div class="sb-item"></div>
+              </div>
+              <div class="mock-content">
+                <div class="mc-bar"></div>
+                <div class="mc-cards">
+                  <div class="mc-card c-orange"></div>
+                  <div class="mc-card c-green"></div>
+                  <div class="mc-card c-blue"></div>
+                </div>
+                <div class="mc-rows">
+                  <div class="mc-row"></div>
+                  <div class="mc-row"></div>
+                  <div class="mc-row"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-label">Personal Project</span>
+          <h3>foodiebayan</h3>
+          <p class="project-subtitle">Web-Based Ordering &amp; Delivery System</p>
+          <p>
+            A web-based food ordering and delivery system built with PHP to streamline
+            vendor operations and improve order tracking. Features admin-controlled order
+            management with full CRUD operations and a responsive dashboard UI.
+          </p>
+          <ul class="feature-list">
+            <li>Food Vendor Order Management</li>
+            <li>CRUD Operations</li>
+            <li>Database &amp; Figma Prototypes</li>
+            <li>Responsive Dashboard UI</li>
+          </ul>
+          <div class="project-tags">
+            <span>PHP</span><span>MySQL</span><span>Figma</span><span>Bootstrap</span>
+          </div>
+          <div class="project-btns">
+            <a href="https://github.com/Trina-IU/foodiebayan" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <button type="button" class="btn btn-ghost btn-sm btn-live-demo">Live Demo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TECH STACK ===================== -->
+  <section class="section section--light" id="techstack">
+    <div class="container">
+      <div class="section-tag" data-anim="up">
+        <span class="tag-bar"></span> TECH STACK
+      </div>
+      <h2 class="heading-lg text-center" data-anim="up">
+        Tools &amp; <span class="text-italic text-golden">Technologies</span>
+      </h2>
+      <div class="tech-grid" data-anim="up">
+        <div class="tech-pill"><span>Java</span></div>
+        <div class="tech-pill"><span>C#</span></div>
+        <div class="tech-pill"><span>JavaScript</span></div>
+        <div class="tech-pill"><span>HTML &amp; CSS</span></div>
+        <div class="tech-pill"><span>PHP</span></div>
+        <div class="tech-pill"><span>MySQL</span></div>
+        <div class="tech-pill"><span>Android Studio</span></div>
+        <div class="tech-pill"><span>Figma</span></div>
+        <div class="tech-pill"><span>Postman</span></div>
+        <div class="tech-pill"><span>REST API</span></div>
+        <div class="tech-pill"><span>Visual Studio</span></div>
+        <div class="tech-pill"><span>QA Testing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section section--dark" id="contact">
+    <div class="container">
+      <div class="section-tag" data-anim="up">
+        <span class="tag-bar"></span> GET IN TOUCH
+      </div>
+      <div class="contact-layout" data-anim="up">
+        <div class="contact-left">
+          <h2 class="heading-lg">
+            Let's work<br /><span class="text-italic text-crimson">together.</span>
+          </h2>
+          <p>Looking for a QA Engineer or Software Developer? Let's talk about how I can help your team ship quality software.</p>
+          <p class="contact-detail">
+            <a href="mailto:trinamarbella20@gmail.com">trinamarbella20@gmail.com</a> ·
+            <a href="viber://chat?number=639763444036">Viber 0976 344 4036</a>
+          </p>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/trina-marbella/" class="social-item has-tooltip" data-tooltip="LinkedIn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5c0-1 1-2 2-2s2 1 2 2v5"/></svg>
+            </a>
+            <a href="https://github.com/Trina-IU" class="social-item has-tooltip" data-tooltip="GitHub" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.84c.85 0 1.7.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.16.59.67.5A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+            </a>
+            <a href="viber://chat?number=639763444036" class="social-item has-tooltip" data-tooltip="Viber" aria-label="Viber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3C7.03 3 3 6.58 3 11c0 2.39 1.19 4.53 3.07 6.06L5 21l3.89-1.95C9.83 19.64 10.89 19.8 12 19.8c4.97 0 9-3.58 9-8.05C21 6.58 16.97 3 12 3z"/><path d="M8.5 11h7M8.5 14h4"/></svg>
+            </a>
+            <a href="mailto:trinamarbella20@gmail.com" class="social-item has-tooltip" data-tooltip="Email" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 7 10-7"/></svg>
+            </a>
+          </div>
+          <a href="assets/cv/Marbella_CV.pdf" class="btn btn-ghost btn-cv has-tooltip" download="Marbella_CV.pdf" data-tooltip="Download CV">↓ Download CV</a>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cName">Name</label>
+                <input type="text" id="cName" name="name" placeholder="Your full name" autocomplete="name" required />
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Email</label>
+                <input type="email" id="cEmail" name="email" placeholder="your@email.com" autocomplete="email" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cMsg">Message</label>
+              <textarea id="cMsg" name="message" rows="5" placeholder="Tell me about your project or role..." required></textarea>
+            </div>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite" hidden></p>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FLOATING DEMO PLAYER ===================== -->
+  <div class="demo-player" id="demoPlayer" aria-hidden="true">
+    <div class="demo-player-header" id="demoPlayerDrag">
+      <span class="demo-player-title" id="demoPlayerTitle">Project Demo</span>
+      <div class="demo-player-winbtns">
+        <button type="button" class="demo-player-winbtn" id="demoPlayerMinimize" aria-label="Minimize">&#8722;</button>
+        <button type="button" class="demo-player-winbtn" id="demoPlayerMaximize" aria-label="Enlarge">&#9634;</button>
+        <button type="button" class="demo-player-winbtn demo-player-winbtn--close" id="demoPlayerClose" aria-label="Close">&#10005;</button>
+      </div>
+    </div>
+    <div class="demo-player-tabs" id="demoPlayerTabs" hidden></div>
+    <div class="demo-player-body" id="demoPlayerBody">
+      <div class="demo-player-backdrop" id="demoPlayerBackdrop" aria-hidden="true"></div>
+      <video class="demo-player-video" id="demoPlayerVideo" playsinline preload="metadata"></video>
+      <div class="demo-player-error" id="demoPlayerError" hidden>
+        <p>Video could not load.</p>
+        <small>Use MP4 format (H.264). MKV and other formats won't play in browsers.</small>
+      </div>
+      <button type="button" class="demo-player-play" id="demoPlayerPlay" aria-label="Play video">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+    </div>
+    <div class="demo-player-resize" id="demoPlayerResize" aria-hidden="true"></div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Trina Marbella. Powered by curiosity, caffeine, and Ctrl + Z.</p>
+      <a href="#hero" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
